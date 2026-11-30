@@ -20,6 +20,7 @@ Este repositório reúne artigos de divulgação científica e reflexões sobre 
 
 ## 📰 Jornal Certajano
 
+- 30 nov. 2026. [Entre presentes e golpes digitais: os perigos das compras de fim de ano](https://www.certajaenergia.com.br/Informativo/Visualizar/edicao-211-dezembro-2026#book/14).
 - 30 set. 2026. [Fotos, documentos e arquivos: o que você não pode perder?](https://www.certajaenergia.com.br/Informativo/Visualizar/edicao-210-outubro-2026#book/14).
 - 31 jul. 2026. [Malware, vírus, trojan... afinal, do que estamos falando?](https://www.certajaenergia.com.br/Informativo/Visualizar/edicao-209-agosto-2026#book/14).
 - 31 maio 2026. [Não seja fisgado nesta pescaria digital!](https://www.certajaenergia.com.br/Informativo/Visualizar/edicao-208-junho-2026#book/14).
