@@ -26,6 +26,10 @@ Este repositório reúne artigos de divulgação científica e reflexões sobre 
 - 31 maio 2026. [Não seja fisgado nesta pescaria digital!](https://www.certajaenergia.com.br/Informativo/Visualizar/edicao-208-junho-2026#book/14).
 - 31 mar. 2026. [Você usa senhas realmente seguras?](https://www.certajaenergia.com.br/Informativo/Visualizar/edicao-207-abril-2026#book/14).
 
+## 📰 NP Expresso
+
+- 9 dez. 2026. [Ironias tecnológicas](https://npexpresso.com.br/geral/artigo-ironias-tecnologicas).
+
 ## 📰 Isto é Extensão UFSM
 
 - 17 abr. 2026. [Projetos de extensão da UFSM colaboram com a segurança cibernética de prefeituras gaúchas](https://ufsm.br/r-1-72544).
