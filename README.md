@@ -14,6 +14,7 @@ Este repositório reúne artigos de divulgação científica e reflexões sobre 
 
 ## 📰 IT Forum
 
+- 22 dez. 2026. [Cibersegurança no agronegócio: transformação digital e riscos cibernéticos](https://itforum.com.br/ciberseguranca-agronegocio-transformacao-riscos/).
 - 30 abr. 2026. [Disputas geopolíticas e a nova onda de ataques cibernéticos contra sistemas de controle industrial](https://itforum.com.br/colunas/disputas-geopoliticas-e-a-nova-onda-de-ataques-ciberneticos-contra-sistemas-de-controle-industrial/).
 - 13 fev. 2026. [As operações do grupo de ransomware Warlock e os riscos potenciais ao domínio cibernético brasileiro](https://itforum.com.br/colunas/ransomware-warlock-riscos-dominio-cibernetico-br/).
 - 15 dez. 2025. [Ameaças internas seguem como um risco crescente para a segurança cibernética das organizações](https://itforum.com.br/colunas/ameacas-internas-risco-crescente/).
